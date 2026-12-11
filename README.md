@@ -343,6 +343,7 @@ project.
 | `extractions/setup-crate` | v2.0.0 | [absolute path](https://github.com/extractions/setup-crate/issues/11) |
 | `peter-evans/create-pull-request` | v8.1.1 | [outdated build](https://github.com/peter-evans/create-pull-request/issues/4366) |
 | `addnab/docker-run-action` | v3 | [`apk` package database](https://github.com/addnab/docker-run-action/pull/67) |
+| `googleapis/release-please-action` | v5.0.2 | [outdated build](https://github.com/googleapis/release-please-action/issues/1237) |
 
 ## Related Work
 
