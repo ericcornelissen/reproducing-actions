@@ -15,6 +15,6 @@ jobs:
       pull-requests: write
     steps:
       - name: Update tooling
-        uses: ericcornelissen/tool-versions-update-action/pr@d5233b4cea938951f384776ba2a4c82b31c98e98 # v2.2.4
+        uses: ericcornelissen/tool-versions-update-action/pr@2600692a3bc372e100a4b29ffd9f9194a737f6d0 # v2.2.5
         with:
           install-tools: false
