@@ -22,10 +22,10 @@ jobs:
     with:
       build-cmd:    npm run build
       install-cmd:  npm clean-install
-      node-version: 20
+      node-version: 24
       repository:   googleapis/release-please-action
   version:
     if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
-      - uses: googleapis/release-please-action@v5.0.1
+      - uses: googleapis/release-please-action@v5.0.2
