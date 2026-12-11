@@ -22,7 +22,7 @@ jobs:
     with:
       build-cmd:    npm run build
       install-cmd:  npm clean-install
-      node-version: 20
+      node-version: 24
       repository:   googleapis/release-please-action
   version:
     if: ${{ false }}
